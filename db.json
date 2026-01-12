@@ -1,0 +1,104 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "user": {
+        "id": 101,
+        "username": "divi_88",
+        "profile_pic": "/react/pic1.jpeg"
+      },
+      "image": "/react/pic2.jpg",
+      "caption": "beautifull sunset #nature feel",
+      "likes": 120,
+      "comments": [
+        {
+          "user": "raja_123",
+          "comment": "wow! nice look "
+        },
+        {
+          "user": "abi_56",
+          "comment": "nice view"
+        },
+        {
+          "user": "pri_22",
+          "comment": "nice "
+        }
+      ],
+      "timestamp": "2025-02-11T18:45:00Z"
+    },
+    {
+      "id": "2",
+      "user": {
+        "id": 109,
+        "username": "sara-lie",
+        "profile_pic": "/react/pic3.jpg"
+      },
+      "image": "/react/pic4.jpeg",
+      "caption": "lie is always nice",
+      "likes": 284,
+      "comments": [
+        {
+          "user": "abi_56",
+          "comment": "nice it!!"
+        },
+        {
+          "user": "pri_22",
+          "comment": "beatu!!"
+        }
+      ]
+    }
+  ],
+  "profile": {
+    "id": 101,
+    "username": "divi_8873",
+    "profile_pic": "/react/pic1.jpeg"
+  },
+  "Suggestions": [
+    {
+      "id": "101",
+      "username": "divi_88",
+      "profile_pic": "/react/pic1.jpeg"
+    },
+    {
+      "id": "109",
+      "username": "sara-lie",
+      "profile_pic": "/react/pic3.jpg"
+    },
+    {
+      "id": "105",
+      "username": "shiva-88",
+      "profile_pic": "/react/pic2.jpg"
+    },
+    {
+      "id": "106",
+      "username": "cute-88",
+      "profile_pic": "/react/pic3.jpg"
+    }
+  ],
+  "story": [
+    {
+      "id": "1",
+      "user": {
+        "id": 101,
+        "username": "divi_88",
+        "profile_pic": "/react/pic1.jpeg"
+      },
+      "image": "/react/pic5.jpg"
+    },
+    {
+      "id": "2",
+      "user": {
+        "id": 109,
+        "username": "sara-lie",
+        "profile_pic": "/react/pic3.jpg"
+      },
+      "image": "/react/pic8.jpg"
+    }
+  ],
+  "followers": [
+    {
+      "id": "109",
+      "username": "sara-lie"
+    }
+  ]
+}
